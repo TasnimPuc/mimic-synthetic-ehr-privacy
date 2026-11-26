@@ -1,0 +1,18 @@
+torch
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+xgboost>=2.0
+matplotlib
+google-cloud-bigquery
+google-cloud-bigquery-storage
+google-cloud-storage
+db-dtypes
+# tests + notebook build
+duckdb>=1.0
+sqlglot>=25,<31
+pytest
+nbformat
+ipython
