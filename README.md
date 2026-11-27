@@ -1,5 +1,7 @@
 # Synthetic EHR + Membership Inference — MIMIC-IV 🔐
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Synthetic data is often presented as "safe to share". This repo measures that claim. It trains three generators
 (**Gaussian copula, TVAE, CTGAN**) on a MIMIC-IV ICU table and checks two things:
 
