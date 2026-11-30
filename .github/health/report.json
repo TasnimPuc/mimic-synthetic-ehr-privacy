@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/mimic-synthetic-ehr-privacy",
     "url": "https://github.com/TasnimPuc/mimic-synthetic-ehr-privacy",
-    "generated": "2026-11-27T16:42Z",
+    "generated": "2026-11-30T04:41Z",
     "window_days": 90,
     "description": "Synthetic ICU data from MIMIC-IV with Gaussian copula, TVAE and CTGAN; measures utility (train-synthetic, test-real) and privacy leakage via membership-inference and distance-to-closest-record attacks.",
     "topics": [
@@ -25,10 +25,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T15:47:37Z",
-    "pushed": "2026-11-27T16:42:10Z",
-    "days_since_push": 0.0,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-11-27T16:42:48Z",
+    "days_since_push": 2.5,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -59,7 +59,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 3,
+    "ci_runs": 5,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -68,11 +68,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 52,
+    "score": 53,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
